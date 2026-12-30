@@ -4,7 +4,8 @@ tone_instructions: "동료에게 말하듯 친근하고 짧은 해요체로 써�
 reviews:
   profile: chill
   auto_review:
-    base_branches: ['.*'] # 스택 PR도 리뷰해요
+    base_branches: ['.*']
+    auto_incremental_review: false
   path_filters:
     - '!package-lock.json'
 
