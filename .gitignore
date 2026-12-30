@@ -1,0 +1,110 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Env
+.env
+.env.*
+!.env.example
+
+### AI Development Tools ###
+
+# Claude Code
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.claude.json
+.claudeignore
+
+# OpenAI Codex
+.codex/
+AGENTS.md
+AGENTS.override.md
+
+# AI Agents & Harness
+.agent/
+.agents/
+.harness/
+.ai/
+
+# Cursor
+.cursor/
+.cursorrules
+.cursorignore
+.cursorindexingignore
+
+# Gemini CLI & Antigravity
+.gemini/
+GEMINI.md
+.antigravity/
+
+# GitHub Copilot
+.github/copilot-instructions.md
+.github/instructions/
+.github/prompts/
+.github/agents/
+.github/skills/
+
+# Windsurf
+.windsurf/
+.windsurfrules
+
+# Cline
+.cline/
+.clinerules
+.clinerules/
+.clineignore
+
+# Roo Code
+.roo/
+.roorules
+.rooignore
+.roomodes
+
+# Aider
+.aider*
+.aider/
+
+# Continue
+.continue/
+.continueignore
+
+# Amazon Q & Kiro
+.amazonq/
+.kiro/
+
+# Augment
+.augment/
+.augmentignore
+
+# OpenCode
+.opencode/
+opencode.json
+opencode.jsonc
+
+# MCP Configuration
+.mcp/
+.mcp.json
+mcp.json
+mcp-config.json
